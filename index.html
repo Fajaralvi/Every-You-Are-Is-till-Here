@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untuk Kamu</title>
+    <meta name="description" content="Sebuah ruang kecil berisi kenangan, rasa, dan hal-hal yang tak sempat terucap.">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Music Modal Popup -->
+    <div id="musicModal" class="music-modal">
+        <div class="music-modal-content">
+            <button class="modal-close" onclick="closeMusic()" aria-label="Close">×</button>
+            <div class="modal-inner">
+                <h1 class="modal-title">Perunggu</h1>
+                <h2 class="modal-subtitle">INI ABADI</h2>
+                <p class="modal-note">Dengarkan lagu ini untuk kami...</p>
+                <div class="modal-music">
+                    <audio id="background-music" src="music/Ini Abadi.mp3" controls></audio>
+                </div>
+                <p class="modal-hint">Klik di mana saja untuk lanjutkan</p>
+            </div>
+        </div>
+    </div>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section d-flex align-items-center justify-content-center text-center">
+        <div class="container">
+            <h1 class="hero-headline">Every You Are, Is Still Here</h1>
+            <p class="hero-subheadline">Tidak untuk mengingatkanmu kembali, hanya agar aku tidak lupa.</p>
+        </div>
+    </section>
+
+    <!-- Hero Section 1 -->
+    <section id="hero1" class="hero-section hero-1 d-flex align-items-center justify-content-center text-center">
+        <div class="container">
+            <h1 class="hero-headline">Kenangan Pertama</h1>
+            <p class="hero-subheadline">Momen yang tak akan terlupakan.</p>
+        </div>
+    </section>
+
+    <!-- Hero Section 2 -->
+    <section id="hero2" class="hero-section hero-2 d-flex align-items-center justify-content-center text-center">
+        <div class="container">
+            <h1 class="hero-headline">Senyuman Abadi</h1>
+            <p class="hero-subheadline">Yang selalu menghiasi hari-hariku.</p>
+        </div>
+    </section>
+
+    <!-- Hero Section 3 -->
+    <section id="hero3" class="hero-section hero-3 d-flex align-items-center justify-content-center text-center">
+        <div class="container">
+            <h1 class="hero-headline">Mata yang Berbicara</h1>
+            <p class="hero-subheadline">Lebih dari seribu kata.</p>
+        </div>
+    </section>
+
+    <!-- Hero Section 4 -->
+    <section id="hero4" class="hero-section hero-4 d-flex align-items-center justify-content-center text-center">
+        <div class="container">
+            <h1 class="hero-headline">Waktu yang Berhenti</h1>
+            <p class="hero-subheadline">Di mana kenangan hidup selamanya.</p>
+        </div>
+    </section>
+
+    <!-- Hero Section 5 -->
+    <section id="hero5" class="hero-section hero-5 d-flex align-items-center justify-content-center text-center">
+        <div class="container">
+            <h1 class="hero-headline">Sejuk Wangimu</h1>
+            <p class="hero-subheadline">Tersisa di sela-sela baju hangatku.</p>
+        </div>
+    </section>
+
+    <!-- Hero Section 6 -->
+    <section id="hero6" class="hero-section hero-6 d-flex align-items-center justify-content-center text-center">
+        <div class="container">
+            <h1 class="hero-headline">Dekapan Nadi</h1>
+            <p class="hero-subheadline">Yang mengalir menjadi seruan di hati.</p>
+        </div>
+    </section>
+
+    <!-- Hero Section 7 -->
+    <section id="hero7" class="hero-section hero-7 d-flex align-items-center justify-content-center text-center">
+        <div class="container">
+            <h1 class="hero-headline">Selimut Kehangatan</h1>
+            <p class="hero-subheadline">Dilengkapi lapisan kasih sayang.</p>
+        </div>
+    </section>
+
+    <!-- Hero Section 8 -->
+    <section id="hero8" class="hero-section hero-8 d-flex align-items-center justify-content-center text-center">
+        <div class="container">
+            <h1 class="hero-headline">Mimpi Berkecukupan</h1>
+            <p class="hero-subheadline">Tanpa harus lembur lagi bersama dirimu.</p>
+        </div>
+    </section>
+
+    <!-- Hero Section 9 -->
+    <section id="hero9" class="hero-section hero-9 d-flex align-items-center justify-content-center text-center">
+        <div class="container">
+            <h1 class="hero-headline">Ini Abadi</h1>
+            <p class="hero-subheadline">Setiap detak jantung menyebut namamu.</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title text-center">Kenangan yang Pernah Nyata</h2>
+            <div class="row g-4 justify-content-center">
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251224-WA0082.jpg" alt="Setiap saat bersamamu adalah hadiah." class="img-fluid">
+                        <p class="gallery-caption">Sejuk wangimu tersisa di sela-sela baju hangatku.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0077.jpg" alt="Dalam matamu, aku menemukan rumah." class="img-fluid">
+                        <p class="gallery-caption">Lihatlah semua sudut itu, bandung kan selalu memelukmu.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0079.jpg" alt="Hari yang sederhana, tapi rasanya lengkap." class="img-fluid">
+                        <p class="gallery-caption">Dinginnya hangatkanmu selalu, dilengkapi lapisan selimut.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0080.jpg" alt="Cinta bukan tentang kesempurnaan, tapi tentang menerima setiap bagian darimu." class="img-fluid">
+                        <p class="gallery-caption">Dekapan nadi yang mengalir menjadi seruan di hati.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0081.jpg" alt="Hatimu adalah tempat aku ingin tinggal selamanya." class="img-fluid">
+                        <p class="gallery-caption">Mimpi berkecukupan tanpa harus lembur lagi.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0082.jpg" alt="Bersama mu, waktu menjadi tak bermakna." class="img-fluid">
+                        <p class="gallery-caption">Abadi, abadi dalam setiap detak hati kita.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0083.jpg" alt="Kamu adalah alasan aku tersenyum setiap hari." class="img-fluid">
+                        <p class="gallery-caption">Terakhir kali kita bicarakan semuanya dengan sunyi.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0084.jpg" alt="Setiap kenangan dengan dirimu adalah seni indah." class="img-fluid">
+                        <p class="gallery-caption">Besok kan bagaimana? Tapi kini ada dirimu.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0085.jpg" alt="Cinta adalah ketika memikirkanmu terasa seperti pulang." class="img-fluid">
+                        <p class="gallery-caption">Tahan hangat dalam dekapan kenangan abadi.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0087.jpg" alt="Di dalam diam, mata mu berbicara lebih keras dari kata-kata." class="img-fluid">
+                        <p class="gallery-caption">Aku masih mendengarmu di dalam gelap malam.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0088.jpg" alt="Jiwa kami berbicara dalam bahasa yang hanya kita pahami." class="img-fluid">
+                        <p class="gallery-caption">Kabar baru tentang mimpi yang ingin kita raih.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0089.jpg" alt="Keindahan sejati ada pada senyumanmu." class="img-fluid">
+                        <p class="gallery-caption">Selimut kehangatan ini akan selalu memukulmu.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0092.jpg" alt="Aku ingin tua bersama mu." class="img-fluid">
+                        <p class="gallery-caption">Dalam senyap, nadi kita berdegup bersama.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0093.jpg" alt="Bersama mu, aku bukan versi terbaik diriku... aku hanya diriku." class="img-fluid">
+                        <p class="gallery-caption">Abadi, abadi, abadi selamanya.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0094.jpg" alt="Hati ku berbicara namanya ketika bibir ku bungkam." class="img-fluid">
+                        <p class="gallery-caption">Geram gusarmu mulai, tapi hatiku tetap milikmu.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0096.jpg" alt="Aku memilih untuk mencintai dirimu setiap hari." class="img-fluid">
+                        <p class="gallery-caption">Janji yang sumbang tidak semenarik dulu lagi.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0097.jpg" alt="Dalam hening, aku dengarkan jantung mu berdebar bersama jantungku." class="img-fluid">
+                        <p class="gallery-caption">Kupingmu yang selalu mendengarkan keluh kesah ku.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0099.jpg" alt="Cinta mu adalah rumah terbaik yang pernah aku kenal." class="img-fluid">
+                        <p class="gallery-caption">Gerayangi kupingku dengan suara hangatmu.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0104.jpg" alt="Setiap detak jantungku mengatakan nama mu." class="img-fluid">
+                        <p class="gallery-caption">Dibungkam lagi janji yang indah untuk selamanya.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0105.jpg" alt="Dengan dirimu, aku menemukan alasan untuk hidup lebih bermakna." class="img-fluid">
+                        <p class="gallery-caption">Tak semenarik dulu, tapi abadi selamanya.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0106.jpg" alt="Cinta mu adalah cahaya di dalam kegelapan ku." class="img-fluid">
+                        <p class="gallery-caption">Lengkapi aku dengan kehangatan pelukanmu.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0107.jpg" alt="Aku tidak butuh surga ketika aku bersama mu." class="img-fluid">
+                        <p class="gallery-caption">Bandung selalu memeluk dengan pelahan dan hangat.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0108.jpg" alt="Kamu adalah impian aku yang menjadi kenyataan." class="img-fluid">
+                        <p class="gallery-caption">Mimpi bersama adalah keabadian yang nyata.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0109.jpg" alt="Hatimu adalah satu-satunya rumah yang aku butuhkan." class="img-fluid">
+                        <p class="gallery-caption">Lengan pelukanmu adalah rumah terhangatku.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0110.jpg" alt="Setiap momen dengan mu adalah catatan pada buku hatiku." class="img-fluid">
+                        <p class="gallery-caption">Setiap detik bersama mu adalah kecukupan.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0111.jpg" alt="Dalam pelukan mu, aku menemukan kedamaian sejati." class="img-fluid">
+                        <p class="gallery-caption">Dalam dekapmu, semua cobaan menjadi ringan.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0112.jpg" alt="Cinta mu adalah seni yang indah di kanvas hati ku." class="img-fluid">
+                        <p class="gallery-caption">Kehidupan kita adalah kanvas keindahan abadi.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0113.jpg" alt="Bersama mu adalah segala yang pernah aku inginkan." class="img-fluid">
+                        <p class="gallery-caption">Ini abadi, apa yang kita punya bersama.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0114.jpg" alt="Cinta bukan akan menyelamatkan dunia, tapi cinta mu menyelamatkan ku." class="img-fluid">
+                        <p class="gallery-caption">Cintamu adalah alas yang menahan duniaku.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0117.jpg" alt="Tawa yang dulu terasa aman." class="img-fluid">
+                        <p class="gallery-caption">Sejuk wangi kesederhanaan di udara sore hari.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0118.jpg" alt="Aku akan memilih dirimu di setiap kehidupan." class="img-fluid">
+                        <p class="gallery-caption">Di setiap hadiah, aku pilih dirimu terus.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0119.jpg" alt="Keindahan sejati bersinar dari matamu." class="img-fluid">
+                        <p class="gallery-caption">Matamu adalah bintang yang selalu menerangi.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0121.jpg" alt="Dengan mu, aku terasa seperti diriku yang sebenarnya." class="img-fluid">
+                        <p class="gallery-caption">Denganmu, aku adalah diriku yang sebenarnya.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0126.jpg" alt="Cinta mu adalah simfoni terindah yang pernah aku dengarkan." class="img-fluid">
+                        <p class="gallery-caption">Suaramu adalah melodi paling indah dunia.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0128.jpg" alt="Setiap napasmu adalah doa aku yang terjawab." class="img-fluid">
+                        <p class="gallery-caption">Setiap napas bersamamu adalah penghidupan.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0129.jpg" alt="Aku mencintai cara mu membuat setiap hari terasa spesial." class="img-fluid">
+                        <p class="gallery-caption">Setiap hari jadi spesial hanya dengan dirimu.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0130.jpg" alt="Bersama mu, surga bukan tentang tempat, tapi tentang orang." class="img-fluid">
+                        <p class="gallery-caption">Surga itu bukan tempat, tapi orang bernama dirimu.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0131.jpg" alt="Hati ku adalah milik mu selamanya." class="img-fluid">
+                        <p class="gallery-caption">Hati ini adalah milikmu selamanya, sepenuh-penuhnya.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0132.jpg" alt="Cinta mu membuat aku percaya pada keajaiban." class="img-fluid">
+                        <p class="gallery-caption">Dengan dirimu ada keajaiban setiap hari.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0133.jpg" alt="Aku masih ingat caramu menatap." class="img-fluid">
+                        <p class="gallery-caption">Aku masih ingat caramu menatapku dengan lembut.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0134.jpg" alt="Setiap senyuman mu adalah alasan aku bersyukur." class="img-fluid">
+                        <p class="gallery-caption">Setiap senyuman darimu adalah berkat untuk hidupku.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0135.jpg" alt="Dengan dirimu, aku merasakan cinta yang belum pernah ada sebelumnya." class="img-fluid">
+                        <p class="gallery-caption">Cintamu adalah yang pertama dan terakhir dalam hidup.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0136.jpg" alt="Cinta mu adalah puisi terbaik dalam hidup ku." class="img-fluid">
+                        <p class="gallery-caption">Setiap kata cinta adalah puisi untuk dirimu.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0137.jpg" alt="Aku ingin memberikan setiap bagian dari diriku untuk mu." class="img-fluid">
+                        <p class="gallery-caption">Semua bagian dari diriku aku berikan untuk mu.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0138.jpg" alt="Mata mu adalah cermin dari jiwa aku yang terdalam." class="img-fluid">
+                        <p class="gallery-caption">Matamu adalah cermin dimana aku melihat diriku yang asli.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0139.jpg" alt="Bersama mu, waktu berhenti dan hanya ada kita berdua." class="img-fluid">
+                        <p class="gallery-caption">Waktu berhenti ketika aku bersama dirimu.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0140.jpg" alt="Cinta mu adalah kebebasan dan keamanan di waktu yang bersamaan." class="img-fluid">
+                        <p class="gallery-caption">Bersamamu adalah kebebasan dan keamanan sejati.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0141.jpg" alt="Dalam setiap detak jantung, aku dengarkan nama mu." class="img-fluid">
+                        <p class="gallery-caption">Setiap detak jantung memanggil nama dirimu.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0142.jpg" alt="Kamu adalah alasan aku ingin menjadi lebih baik." class="img-fluid">
+                        <p class="gallery-caption">Dirimu adalah alasan aku ingin menjadi lebih baik.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0143.jpg" alt="Setiap hari tanpa mu terasa seperti jumlah hari yang dicuri." class="img-fluid">
+                        <p class="gallery-caption">Sehari tanpa dirimu terasa seperti abad yang hilang.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0144.jpg" alt="Cinta mu adalah cerita paling indah yang ingin aku ceritakan." class="img-fluid">
+                        <p class="gallery-caption">Cerita kita adalah cerita paling indah yang ada.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0146.jpg" alt="Aku menemukan diriku di dalam hatimu." class="img-fluid">
+                        <p class="gallery-caption">Diri sejatiku aku temukan di dalam hati dirimu.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0147.jpg" alt="Dengan mu, aku tahu apa artinya memberi tanpa meminta kembali." class="img-fluid">
+                        <p class="gallery-caption">Memberi padamu adalah pemberian tanpa pamrih.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0148.jpg" alt="Cinta mu adalah keindahan yang aku temukan dalam kesederhanaan." class="img-fluid">
+                        <p class="gallery-caption">Keindahan sejati ada dalam kesederhanaan bersama mu.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0149.jpg" alt="Setiap saat dengan mu adalah karunia yang aku hargai." class="img-fluid">
+                        <p class="gallery-caption">Setiap saat bersama mu adalah harta yang tak ternilai.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0150.jpg" alt="Hati mu adalah tempat aman untuk semua kelemahan ku." class="img-fluid">
+                        <p class="gallery-caption">Hatimu adalah benteng yang menjaga semua kelemahanku.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0151.jpg" alt="Cinta mu membuat hidup aku lebih berwarna." class="img-fluid">
+                        <p class="gallery-caption">Dirimu membuat setiap warna kehidupanku lebih cerah.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0152.jpg" alt="Aku mencintai cara mu mencintai aku kembali." class="img-fluid">
+                        <p class="gallery-caption">Aku mencintai bagaimana dirimu mencintai aku kembali.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0154.jpg" alt="Bersama mu adalah misi paling penting dalam hidup ku." class="img-fluid">
+                        <p class="gallery-caption">Hidup bersamamu adalah misi paling bermakna.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0155.jpg" alt="Cinta mu adalah angin dalam layar ku." class="img-fluid">
+                        <p class="gallery-caption">Dirimu adalah angin yang menggerakkan layar impianku.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0156.jpg" alt="Setiap keindahan di dunia pucat dibandingkan dengan cinta mu." class="img-fluid">
+                        <p class="gallery-caption">Semua keindahan dunia tidak sebanding denganmu.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0157.jpg" alt="Aku ingin menjadi alasan terbesar untuk tersenyum mu." class="img-fluid">
+                        <p class="gallery-caption">Aku ingin menjadi alasan senyumanmu setiap hari.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0158.jpg" alt="Cinta mu adalah bahasa yang berbicara langsung ke hati ku." class="img-fluid">
+                        <p class="gallery-caption">Cintamu berbicara langsung ke hati tanpa kata-kata.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0159.jpg" alt="Dengan mu, aku belajar apa artinya menjadi lengkap." class="img-fluid">
+                        <p class="gallery-caption">Bersamamu, aku mengerti apa itu menjadi utuh.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0160.jpg" alt="Setiap kisah cinta aku dimulai dan berakhir dengan mu." class="img-fluid">
+                        <p class="gallery-caption">Cerita cintaku dimulai dan berakhir dengan mu.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0161.jpg" alt="Cinta mu adalah keajaiban terbesar dalam hidup ku." class="img-fluid">
+                        <p class="gallery-caption">Keajaiban terbesar adalah hadirnya dirimu dalam hidupku.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0162.jpg" alt="Aku tidak perlu berbicara ketika mata mu berbicara untuk ku." class="img-fluid">
+                        <p class="gallery-caption">Matamu berbicara apa yang bibirku tidak sanggup.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0163.jpg" alt="Bersama mu, aku menemukan cinta sejati." class="img-fluid">
+                        <p class="gallery-caption">Dalam dirimu aku menemukan makna cinta sejati.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0164.jpg" alt="Hati mu adalah satu-satunya rumah yang ingin aku bangun." class="img-fluid">
+                        <p class="gallery-caption">Hatimu adalah rumah yang ingin aku bangun selamanya.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0165.jpg" alt="Cinta mu adalah buku paling indah yang pernah aku baca." class="img-fluid">
+                        <p class="gallery-caption">Cerita cintamu adalah buku paling indah pernah kutulis.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0166.jpg" alt="Waktu berjalan, kenangan tidak." class="img-fluid">
+                        <p class="gallery-caption">Waktu berlalu, tapi kenangan bersama mu abadi.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0167.jpg" alt="Setiap langkah hidupku dibimbing oleh cinta mu." class="img-fluid">
+                        <p class="gallery-caption">Setiap langkah hidupku dipandu oleh cintamu yang abadi.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0168.jpg" alt="Cinta mu adalah satu-satunya kebutuhan hati ku." class="img-fluid">
+                        <p class="gallery-caption">Cintamu adalah satu-satunya yang dibutuhkan hatiku.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0169.jpg" alt="Dengan mu, aku tahu arti dari kebahagiaan sejati." class="img-fluid">
+                        <p class="gallery-caption">Denganmu, barulah aku tahu apa kebahagiaan sejati.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0188.jpg" alt="Aku akan mencintai mu dalam setiap kehidupan di alam semesta ini." class="img-fluid">
+                        <p class="gallery-caption">Di setiap kehidupan, aku akan selalu pilih dirimu.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0194.jpg" alt="Setiap momen adalah istimewa ketika aku bersama mu." class="img-fluid">
+                        <p class="gallery-caption">Setiap momen jadi istimewa ketika bersama dirimu.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0197.jpg" alt="Beberapa hal memang tidak untuk kembali." class="img-fluid">
+                        <p class="gallery-caption">Beberapa hal tak perlu untuk kembali, hanya abadi maju.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0212.jpg" alt="Cinta mu adalah ombak yang membawa ku pulang." class="img-fluid">
+                        <p class="gallery-caption">Cintamu seperti ombak yang membawaku pulang ke dirimu.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0217.jpg" alt="Aku memilih hidup dengan mu selamanya." class="img-fluid">
+                        <p class="gallery-caption">Aku memilih hidup bersama dirimu selamanya abadi.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0257.jpg" alt="Setiap kunci kebahagiaan aku adalah nama mu." class="img-fluid">
+                        <p class="gallery-caption">Nama dirimu adalah kunci semua kebahagiaan aku.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0259.jpg" alt="Cinta mu adalah gravitasi yang menahan aku tetap bersama mu." class="img-fluid">
+                        <p class="gallery-caption">Cintamu adalah gravitasi yang menahan aku di dekat dirimu.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0261.jpg" alt="Dengan mu, dunia terasa seperti surga kecil kami." class="img-fluid">
+                        <p class="gallery-caption">Dunia adalah surga kecil ketika ada dirimu di sini.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0263.jpg" alt="Setiap senyuman mu adalah hadiah terbaik untuk hati ku." class="img-fluid">
+                        <p class="gallery-caption">Senyuman darimu adalah hadiah paling berharga untuk hati.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0265.jpg" alt="Cinta mu adalah tujuan dari setiap perjalanan ku." class="img-fluid">
+                        <p class="gallery-caption">Dirimu adalah tujuan dari semua perjalanan hatiku.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0267.jpg" alt="Aku akan selalu memilih mu, bahkan di akhir dunia." class="img-fluid">
+                        <p class="gallery-caption">Aku akan selalu pilih dirimu, bahkan saat dunia berakhir.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0269.jpg" alt="Setiap doa aku adalah tentang cinta mu." class="img-fluid">
+                        <p class="gallery-caption">Setiap doa aku adalah tentang bagaimana aku mencintaimu.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0271.jpg" alt="Cinta mu adalah satu-satunya kebenaran yang aku percayai." class="img-fluid">
+                        <p class="gallery-caption">Cintaku padamu adalah satu-satunya kebenaran kupercaya.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0273.jpg" alt="Dengan mu, aku menemukan alasan untuk tersenyum setiap hari." class="img-fluid">
+                        <p class="gallery-caption">Dirimu adalah alasan aku tersenyum setiap hari.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0275.jpg" alt="Setiap detik hidup aku lebih bermakna dengan mu." class="img-fluid">
+                        <p class="gallery-caption">Setiap detik hidup lebih bermakna karena kehadiran dirimu.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0277.jpg" alt="Cinta mu adalah cahaya yang memandu aku di kegelapan." class="img-fluid">
+                        <p class="gallery-caption">Cintamu adalah cahaya yang membimbing jalan kegelapanku.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0279.jpg" alt="Aku ingin menghabiskan setiap sedetik kehidupan dengan mu." class="img-fluid">
+                        <p class="gallery-caption">Aku ingin habiskan setiap detik kehidupan dengan dirimu.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0281.jpg" alt="Setiap permulaan baru dimulai dengan mu." class="img-fluid">
+                        <p class="gallery-caption">Setiap permulaan baru adalah kesempatan bersama dirimu.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0283.jpg" alt="Cinta mu adalah seni yang paling indah dalam hidup aku." class="img-fluid">
+                        <p class="gallery-caption">Cintamu adalah seni paling indah dalam kisah hidupku.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0286.jpg" alt="Dengan mu, aku tahu apa artinya merasa aman dan dicintai." class="img-fluid">
+                        <p class="gallery-caption">Denganmu, aku merasa aman dan dicintai sepenuh hati.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0287.jpg" alt="Setiap jantung beat aku adalah lagu cinta untuk mu." class="img-fluid">
+                        <p class="gallery-caption">Setiap detak jantung aku adalah lagu cinta untuk dirimu.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0289.jpg" alt="Cinta mu adalah mimpi yang menjadi nyata." class="img-fluid">
+                        <p class="gallery-caption">Dirimu adalah mimpi yang akhirnya menjadi kenyataan.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0291.jpg" alt="Aku akan mencintai mu dengan sepenuh hati selamanya." class="img-fluid">
+                        <p class="gallery-caption">Aku mencintai dirimu dengan segenap hati selamanya.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0294.jpg" alt="Setiap momen dengan mu adalah berharga." class="img-fluid">
+                        <p class="gallery-caption">Setiap momen bersama dirimu adalah harta yang berharga.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0295.jpg" alt="Cinta mu adalah satu-satunya revolusi yang aku butuhkan." class="img-fluid">
+                        <p class="gallery-caption">Cintamu adalah revolusi yang aku butuhkan dalam hidup.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0297.jpg" alt="Dengan mu, setiap hari adalah petualangan baru." class="img-fluid">
+                        <p class="gallery-caption">Dengan dirimu, setiap hari adalah petualangan baru.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0300.jpg" alt="Setiap tawa dengan mu adalah kenangan yang ingin aku simpan." class="img-fluid">
+                        <p class="gallery-caption">Setiap tawa bersama dirimu adalah kenangan untuk abadi.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0301.jpg" alt="Cinta mu adalah lagu yang selalu terputar di hati ku." class="img-fluid">
+                        <p class="gallery-caption">Cinta mu adalah lagu yang selalu terputar di hati ku.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0303.jpg" alt="Aku mencintai setiap bagian dari mu yang unik." class="img-fluid">
+                        <p class="gallery-caption">Aku mencintai setiap bagian dari mu yang unik.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0305.jpg" alt="Setiap cinta aku untuk mu adalah kekal." class="img-fluid">
+                        <p class="gallery-caption">Setiap cinta aku untuk mu adalah kekal.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0307.jpg" alt="Cinta mu adalah tinta dalam novel hidup aku." class="img-fluid">
+                        <p class="gallery-caption">Cinta mu adalah tinta dalam novel hidup aku.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0309.jpg" alt="Dengan mu, aku belajar bahwa cinta sejati ada." class="img-fluid">
+                        <p class="gallery-caption">Dengan mu, aku belajar bahwa cinta sejati ada.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0312.jpg" alt="Setiap mata mu berbicara ribuan kata cinta." class="img-fluid">
+                        <p class="gallery-caption">Setiap mata mu berbicara ribuan kata cinta.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0313.jpg" alt="Cinta mu adalah bintang utara yang memandu aku." class="img-fluid">
+                        <p class="gallery-caption">Cinta mu adalah bintang utara yang memandu aku.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0315.jpg" alt="Aku akan selalu memilih mu, dalam setiap skenario." class="img-fluid">
+                        <p class="gallery-caption">Aku akan selalu memilih mu, dalam setiap skenario.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0317.jpg" alt="Setiap hari adalah hadiah ketika aku bersama mu." class="img-fluid">
+                        <p class="gallery-caption">Setiap hari adalah hadiah ketika aku bersama mu.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0319.jpg" alt="Cinta mu adalah bunga yang mekar di hati ku setiap saat." class="img-fluid">
+                        <p class="gallery-caption">Cinta mu adalah bunga yang mekar di hati ku setiap saat.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0321.jpg" alt="Dengan mu, aku menjadi versi terbaik dari diriku sendiri." class="img-fluid">
+                        <p class="gallery-caption">Dengan mu, aku menjadi versi terbaik dari diriku sendiri.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0323.jpg" alt="Setiap pelukan mu adalah keamanan yang aku butuhkan." class="img-fluid">
+                        <p class="gallery-caption">Setiap pelukan mu adalah keamanan yang aku butuhkan.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0325.jpg" alt="Cinta mu adalah satu-satunya bahasa yang aku butuhkan untuk berbicara." class="img-fluid">
+                        <p class="gallery-caption">Cinta mu adalah satu-satunya bahasa yang aku butuhkan untuk berbicara.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0328.jpg" alt="Aku ingin tua bersama mu dan mencintai mu lebih banyak setiap hari." class="img-fluid">
+                        <p class="gallery-caption">Aku ingin tua bersama mu dan mencintai mu lebih banyak setiap hari.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0329.jpg" alt="Setiap langkah menuju masa depan, aku ingin itu bersama mu." class="img-fluid">
+                        <p class="gallery-caption">Setiap langkah menuju masa depan, aku ingin itu bersama mu.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0331.jpg" alt="Cinta mu adalah karya seni terbaik yang pernah aku lihat." class="img-fluid">
+                        <p class="gallery-caption">Cinta mu adalah karya seni terbaik yang pernah aku lihat.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0334.jpg" alt="Dengan mu, hidup adalah abadi." class="img-fluid">
+                        <p class="gallery-caption">Dengan mu, hidup adalah abadi.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0335.jpg" alt="Setiap kata cinta aku diawali dan diakhiri dengan mu." class="img-fluid">
+                        <p class="gallery-caption">Setiap kata cinta aku diawali dan diakhiri dengan mu.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0337.jpg" alt="Cinta mu adalah keindahan di tengah ketidaksempurnaan." class="img-fluid">
+                        <p class="gallery-caption">Cinta mu adalah keindahan di tengah ketidaksempurnaan.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0339.jpg" alt="Aku ingin menggambarkan cinta mu dengan istilah kami sendiri." class="img-fluid">
+                        <p class="gallery-caption">Aku ingin menggambarkan cinta mu dengan istilah kami sendiri.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0341.jpg" alt="Setiap cinta mu adalah janji yang aku ingin tepati." class="img-fluid">
+                        <p class="gallery-caption">Setiap cinta mu adalah janji yang aku ingin tepati.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0343.jpg" alt="Cinta mu adalah satu-satunya kebenaran di dunia yang berubah." class="img-fluid">
+                        <p class="gallery-caption">Cinta mu adalah satu-satunya kebenaran di dunia yang berubah.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0345.jpg" alt="Dengan mu, aku merasakan cinta dalam bentuk yang paling murni." class="img-fluid">
+                        <p class="gallery-caption">Dengan mu, aku merasakan cinta dalam bentuk yang paling murni.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0347.jpg" alt="Setiap saat dengan mu adalah sakramen kehidupan ku." class="img-fluid">
+                        <p class="gallery-caption">Setiap saat dengan mu adalah sakramen kehidupan ku.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0349.jpg" alt="Cinta mu adalah angin yang membawa aku ke rumah." class="img-fluid">
+                        <p class="gallery-caption">Cinta mu adalah angin yang membawa aku ke rumah.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0351.jpg" alt="Aku akan mencintai mu hingga akhir waktu dan bahkan setelahnya." class="img-fluid">
+                        <p class="gallery-caption">Aku akan mencintai mu hingga akhir waktu dan bahkan setelahnya.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0354.jpg" alt="Setiap impian aku adalah impian yang melibatkan mu." class="img-fluid">
+                        <p class="gallery-caption">Setiap impian aku adalah impian yang melibatkan mu.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0355.jpg" alt="Cinta mu adalah pelangi setelah badai dalam hidup ku." class="img-fluid">
+                        <p class="gallery-caption">Cinta mu adalah pelangi setelah badai dalam hidup ku.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0357.jpg" alt="Dengan mu, aku belajar bahwa cinta adalah tindakan, bukan hanya kata-kata." class="img-fluid">
+                        <p class="gallery-caption">Dengan mu, aku belajar bahwa cinta adalah tindakan, bukan hanya kata-kata.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0360.jpg" alt="Setiap kenangan indah dengan mu adalah harta karun aku." class="img-fluid">
+                        <p class="gallery-caption">Setiap kenangan indah dengan mu adalah harta karun aku.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0361.jpg" alt="Cinta mu adalah keajaiban yang tidak pernah aku hentikan untuk percayai." class="img-fluid">
+                        <p class="gallery-caption">Cinta mu adalah keajaiban yang tidak pernah aku hentikan untuk percayai.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0363.jpg" alt="Aku adalah milik mu sepenuhnya dan selamanya." class="img-fluid">
+                        <p class="gallery-caption">Aku adalah milik mu sepenuhnya dan selamanya.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0367.jpg" alt="Setiap hari adalah kesempatan baru untuk mencintai mu lebih banyak." class="img-fluid">
+                        <p class="gallery-caption">Setiap hari adalah kesempatan baru untuk mencintai mu lebih banyak.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0370.jpg" alt="Cinta mu adalah satu-satunya yang membuat aku merasa lengkap." class="img-fluid">
+                        <p class="gallery-caption">Cinta mu adalah satu-satunya yang membuat aku merasa lengkap.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0371.jpg" alt="Dengan mu, aku menemukan rumah sejati di hatimu." class="img-fluid">
+                        <p class="gallery-caption">Dengan mu, aku menemukan rumah sejati di hatimu.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0373.jpg" alt="Setiap momen dengan mu adalah keindahan yang tak terlupakan." class="img-fluid">
+                        <p class="gallery-caption">Setiap momen dengan mu adalah keindahan yang tak terlupakan.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="gallery-item">
+                        <img src="KETAP LOWRA 2025/IMG-20251226-WA0375.jpg" alt="Cinta mu adalah cerita abadi yang ingin aku tulis bersama mu." class="img-fluid">
+                        <p class="gallery-caption">Cinta mu adalah cerita abadi yang ingin aku tulis bersama mu.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Letter Section -->
+    <section id="letter" class="letter-section">
+        <div class="container">
+            <h2 class="section-title text-center">Sedikit Kata</h2>
+            <div class="letter-content">
+                <p>Aku tidak membangun ini untuk membuatmu kembali.</p>
+                <p>Aku hanya ingin memberi tempat pada sesuatu yang pernah berarti.</p>
+                <p>Jika suatu hari kamu membacanya, semoga kamu baik-baik saja.</p>
+                <p>Itu saja sudah cukup.</p>
+            </div>
+
+    <!-- Footer -->
+    <footer class="footer text-center py-4">
+        <p>Dibuat dengan tenang, tanpa harap yang berlebihan. &copy; 2026</p>
+    </footer>
+
+    <!-- Music Modal -->
+    <div class="modal fade" id="musicModal" tabindex="-1" aria-labelledby="musicModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="musicModalLabel">Selamat Datang</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <p>Apakah Anda ingin memutar musik latar belakang?</p>
+                    <button type="button" class="btn btn-primary" id="playMusicBtn">Ya, Putar Musik</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
